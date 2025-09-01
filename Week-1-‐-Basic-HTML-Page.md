@@ -17,7 +17,7 @@ Inside vi:
 1. Press i to enter insert mode.
 2. Type the following HTML content:
 
-" <!DOCTYPE html>
+``` <!DOCTYPE html>
 <html>
 <head>
     <title>Welcome</title>
@@ -26,7 +26,7 @@ Inside vi:
     <h1>This is your webpage!</h1>
 </body>
 </html>
-"
+```
 3. Press Esc to exit insert mode.
 4. Type :wq and press Enter to write and quit.
 
